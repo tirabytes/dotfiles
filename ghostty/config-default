@@ -36,6 +36,7 @@ macos-non-native-fullscreen = visible-menu
 macos-titlebar-style = tabs
 macos-icon = glass
 macos-icon-frame = plastic
+
 # Shaders
 #custom-shader = /Users/rigvillarias/.config/ghostty/shaders/bettercrt.glsl
 #custom-shader = /Users/rigvillarias/.config/ghostty/shaders/animated-gradient-shader.glsl
