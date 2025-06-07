@@ -1,0 +1,27 @@
+Formulae:
+==> Formulae
+aom             glib            libevent        libvmaf         oniguruma       srt
+aribb24         gmp             libgit2         libvorbis       opencore-amr    svt-av1
+bat             gnutls          libidn2         libvpx          openexr         tesseract
+brotli          go              libmicrohttpd   libx11          openjpeg        theora
+ca-certificates graphite2       libnghttp2      libxau          openssl@3       tldr
+cairo           harfbuzz        libogg          libxcb          opus            unbound
+cjson           highway         libpng          libxdmcp        p11-kit         webp
+dav1d           icu4c@77        librist         libxext         pango           wget
+eza             imath           libsamplerate   libxrender      pcre2           x264
+fastfetch       iproute2mac     libsndfile      libzip          pixman          x265
+ffmpeg          jpeg-turbo      libsodium       little-cms2     python@3.13     xorgproto
+flac            jpeg-xl         libsoxr         lz4             rav1e           xvid
+fontconfig      lame            libssh          lzo             readline        xz
+freetype        leptonica       libssh2         mbedtls         rubberband      zeromq
+frei0r          libarchive      libtasn1        mpdecimal       sdl2            zimg
+fribidi         libass          libtiff         mpg123          snappy          zoxide
+fzf             libb2           libunibreak     ncurses         speedtest-cli   zsh
+gettext         libbluray       libunistring    nettle          speex           zstd
+giflib          libdeflate      libvidstab      oh-my-posh      sqlite
+
+==> Casks
+font-fira-code-nerd-font        ghostty                         itsycal
+
+Casks:
+font-fira-code-nerd-font        ghostty                         itsycal
