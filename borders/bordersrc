@@ -1,0 +1,10 @@
+#!/bin/bash
+
+options=(
+    style=round
+    width=6.0
+    hidpi=off
+        active_color=0xffff7300    # Turbo orange
+        inactive_color=0xffa259ff  # Purple
+)
+borders "${options[@]}"
